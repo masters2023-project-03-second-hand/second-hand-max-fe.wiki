@@ -1,1 +1,6 @@
-Welcome to the second-hand-max-fe wiki!
+# 중고거래 서비스
+> 코드스쿼드 네번째 팀 프로젝트
+
+## 목차
+- [`그라운드룰`]()
+- [`키워드`]()
